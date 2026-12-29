@@ -26,32 +26,27 @@ Experiments in what a coding agent can ship end to end on a tight brief:
 - [Emberfall](https://github.com/mminaei/makefun-survival-game), a survival game; [Sunpatch Garden](https://github.com/mminaei/makefun-gardening-game), a gardening game; [Tidebound](https://github.com/mminaei/makefun-arcade-game), an arcade game.
 - [A checkers engine in 3,800 bytes of Python](https://github.com/mminaei/makefun-tiny-checkers) and [a spreadsheet formula evaluator under 8 KB of TypeScript](https://github.com/mminaei/makefun-tiny-spreadsheet).
 
-## Private projects (anonymized)
+## Private work
 
-A high-level index of the 21 private repositories in this account, listed under pseudonyms to keep confidential details private:
+A few of the 21 private repositories in this account, under code names:
 
-- **Project Subsurface Flow**: A differentiable physics-based subsurface simulation engine in Python with sparse automatic differentiation and adjoint gradients.
-- **Project Synthetic Atlas**: An active synthetic earth-model and simulated geophysical dataset library designed for training, testing, and benchmarking subsurface methods.
-- **Project Synthetic Atlas (Archive)**: An earlier specification and prototype snapshot for the synthetic geophysical dataset library.
-- **Project Nested Cut**: An active local-first 2D CAD drawing analyzer and deterministic sheet-nesting quoting engine.
-- **Project Nested Cut (Archive)**: An earlier prototype snapshot for the 2D CAD quoting and sheet-nesting tool.
-- **Project Record Engine**: An active automated document-processing pipeline and web stack for structured public-records research.
-- **Project Record Engine (Archive)**: An earlier specification and backend test-suite snapshot for the structured public-records research pipeline.
-- **Project Exam Lab**: An active single-engine practice exam simulator supporting modular, blueprint-driven study packs.
-- **Project Exam Lab (Archive)**: An earlier specification and generator snapshot for the modular practice exam simulator.
-- **Project Tract Desk**: A full-stack TypeScript and Python operating platform combining data-matching pipelines, pricing feeds, and automated fulfillment.
-- **Project Pipeline Exchange**: A product architecture and validation plan for a marketplace of auditable AI pipelines with verifiable compute-cost receipts.
-- **Project Exchange Landing**: A lightweight static landing page for exploring interest in the auditable AI pipeline marketplace concept.
-- **Project Audit Library**: A structured protocol and generated library of evidence-based commercial website audit reports produced via an automated workflow.
-- **Project Audit Storefront**: A zero-dependency static storefront generator serving the commercial audit report catalog.
-- **Project Flat Auction**: A concept specification and founder build plan for a streamlined, flat-fee online auction platform.
-- **Project Weather Paper**: A read-only Python paper-trading bot that tests weather-linked prediction market strategies without placing real orders.
-- **Project Media Local**: A design-stage, self-hosted local pipeline for turning long-form recordings into captioned clips and written summaries.
-- **Project Narrative Pitch**: A narrative-driven sports game project combining story documentation, art assets, and an interactive engine prototype.
-- **Project Local Audio**: An offline Python tool that converts non-English rich-text documents into spoken audiobooks using local neural TTS models.
-- **Project Agent Router**: A multi-agent coding orchestration setup that routes tasks to specialized sub-agents with reusable workflow skills across IDE assistants.
-- **Project Billing Sheet**: A small internal Python utility for generating formatted client invoices and proposals from spreadsheet inputs.
+- **Project Bedrock:** a research engine for modeling what happens below ground.
+- **Project Relay:** a setup for coordinating several AI coding assistants on one job.
+- **Project Playbook:** a story-driven game prototype.
+- **Project Atlas:** a library of generated data for testing and comparing methods.
+- **Project Blueprint:** a tool that turns technical drawings into quick, reliable estimates.
+- **Project Ledger:** a pipeline that turns messy documents into organized, searchable information.
+- **Project Study Hall:** a flexible practice and study tool.
+- **Project Groundwork:** a full-stack platform that ties data, pricing and delivery together.
+- **Project Receipt:** an early concept for making AI work easier to trust and verify, with a small landing page.
+- **Project Lens:** an automated way to produce and publish in-depth reviews.
+- **Project Gavel:** an early plan for a simpler kind of online marketplace.
+- **Project Forecast:** a sandbox for testing data-driven strategies.
+- **Project Studio:** an early design for turning long recordings into shorter content.
+- **Project Narrator:** an offline tool that turns documents into audio.
+- **Project Paperwork:** a small helper for routine business documents.
 
+Some of these also have archived early versions.
 ## Earlier work
 
 - **[Geoscience](https://github.com/mminaei/Geoscience)**: oil and gas software I developed in industry, including SEG-Y and LAS readers, seismic plotting and processing, rock mechanics and petrophysical evaluation. Mostly Delphi, some C#.
